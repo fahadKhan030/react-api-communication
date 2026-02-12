@@ -1,0 +1,36 @@
+import React from "react";
+
+const Navbar = () => {
+  return (
+    <div className="max-w-[1400px] w-full flex justify-between items-center">
+      <div>
+        <img src="https://techwave.framer.website/" alt="" />
+        <h3 className="font-semibold text-3xl">Tech Wave</h3>
+      </div>
+
+      <div className="flex  gap-5 items-center">
+        <ul className="flex gap-5">
+          <li className="text-gray-400 m-auto hover:px-2 hover:bg-gray-400 hover:text-black rounded-md  text-xl flex items-center cursor-pointer transform duration-100">
+            store
+          </li>
+          <li className="text-gray-400 m-auto hover:px-2 hover:bg-gray-400 hover:text-black rounded-md  text-xl flex items-center cursor-pointer transform duration-100">
+            About
+          </li>
+          <li className="text-gray-400 m-auto hover:px-2 hover:bg-gray-400 hover:text-black rounded-md  text-xl flex items-center cursor-pointer transform duration-100">
+            Support
+          </li>
+          <li className="text-gray-400 m-auto hover:px-2 hover:bg-gray-400 hover:text-black rounded-md  text-xl flex items-center cursor-pointer transform duration-100">
+            Contact
+          </li>
+        </ul>
+        <input
+          type="search"
+          className="border-2 border-gray-300 px-4 rounded-full py-2"
+          placeholder="Search"
+        />
+      </div>
+    </div>
+  );
+};
+
+export default Navbar;

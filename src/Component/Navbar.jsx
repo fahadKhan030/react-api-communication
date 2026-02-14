@@ -1,6 +1,6 @@
 import React from "react";
 
-const Navbar = () => {
+const Navbar = ({ Text, setText }) => {
   return (
     <div className="max-w-[1400px] w-full flex justify-between items-center">
       <div>
@@ -9,7 +9,7 @@ const Navbar = () => {
       </div>
 
       <div className="flex  gap-5 items-center">
-        <ul className="flex gap-5">
+        <ul className="hidden md:flex gap-5 ">
           <li className="text-gray-400 m-auto hover:px-2 hover:bg-gray-400 hover:text-black rounded-md  text-xl flex items-center cursor-pointer transform duration-100">
             store
           </li>
@@ -27,6 +27,8 @@ const Navbar = () => {
           type="search"
           className="border-2 border-gray-300 px-4 rounded-full py-2"
           placeholder="Search"
+          value={Text}
+          onChange={(e) => setText(e.target.value)}
         />
       </div>
     </div>

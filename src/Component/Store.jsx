@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef } from "react";
-import { useFormState } from "react-dom";
+// import UseDebounce from "../Hooks/UseDebounce";
 
 const Store = ({ Text }) => {
   const [product, setProduct] = useState([]);
@@ -25,7 +25,7 @@ const Store = ({ Text }) => {
   return (
     <div className="mt-30 max-w-[1400px] px-4  flex justify-start items-start w-full flex-col">
       <div>
-        <h2 className="text-6xl font-semibold">Store</h2>
+        <h2 className="text-4xl font-semibold">Store</h2>
         <div className="flex gap-5 text-xl items-center font-medium mt-5">
           <button
             className={` ${filterCat === "all" ? "px-2 py-1 border rounded-2xl" : ""}`}
@@ -65,12 +65,12 @@ const Store = ({ Text }) => {
               <article className="mt-10  hover:scale-105 transition-transform duration-300 hover:pointer-cursor max-w-[300px]">
                 <div>
                   <div className="px-4 py-3  rounded-2xl mb-5 bg-[#f6f7f7]">
-                    <img src={items.images} alt="" className="" />
+                    <img src={items.images[0]} alt="" className="" />
                   </div>
                   <div>
                     <h5 className="text-xl font-medium">{items.title}</h5>
                     <p className="text-gray-400">{items.description}</p>
-                    <span className="font-medium">$349.99 USD</span>
+                    <span className="font-medium">${items.price}</span>
                   </div>
                 </div>
               </article>
